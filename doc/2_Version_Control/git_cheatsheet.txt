@@ -1,0 +1,26 @@
+Git Commands Cheatsheet:
+
+Basic Commands:
+- git commit
+- git branch
+- git checkout
+- git pull
+- git push
+- git merge
+- git rebase
+
+Branch Management:
+- git branch [branch_name]      # Create new branch
+- git checkout [branch_name]    # Switch to branch
+- git checkout -b [branch_name] # Create and switch to new branch
+
+Remote Operations:
+- git remote -v                 # View remote repositories
+- git fetch [remote]            # Download updates
+- git pull [remote] [branch]    # Fetch + merge
+- git push [remote] [branch]    # Push to remote
+
+Status & Information:
+- git status
+- git log
+- git diff
